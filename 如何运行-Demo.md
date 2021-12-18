@@ -1,8 +1,8 @@
-导入 [Hippo4J 初始化 SQL 语句](https://github.com/acmenlt/dynamic-threadpool/blob/develop/hippo4j-server/conf/hippo4j_manager.sql)
+## 准备工作
 
-1. 启动 [hippo4j-server](https://github.com/acmenlt/dynamic-threadpool/tree/develop/hippo4j-server) 模块下 ServerApplication 应用类
-
-2. 启动 [hippo4j-example](https://github.com/acmenlt/dynamic-threadpool/tree/develop/hippo4j-example) 模块下 ExampleApplication 应用类
+1. 导入 [Hippo4J 初始化 SQL 语句](https://github.com/acmenlt/dynamic-threadpool/blob/develop/hippo4j-server/conf/hippo4j_manager.sql)
+2. 启动 [hippo4j-server](https://github.com/acmenlt/dynamic-threadpool/tree/develop/hippo4j-server) 模块下 ServerApplication 应用类
+3. 启动 [hippo4j-example](https://github.com/acmenlt/dynamic-threadpool/tree/develop/hippo4j-example) 模块下 ExampleApplication 应用类
 
 
 通过接口修改线程池中的配置。HTTP POST 路径：http://localhost:6691/hippo4j/v1/cs/configs ，Body 请求体如下：
