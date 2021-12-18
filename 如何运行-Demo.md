@@ -1,8 +1,4 @@
-
-
-## 如何运行 Demo？
-
-目前动态线程池功能已经完成，可以直接把代码拉到本地运行。导入 [Hippo4J 初始化 SQL 语句](https://github.com/acmenlt/dynamic-threadpool/blob/develop/hippo4j-server/conf/hippo4j_manager.sql)
+导入 [Hippo4J 初始化 SQL 语句](https://github.com/acmenlt/dynamic-threadpool/blob/develop/hippo4j-server/conf/hippo4j_manager.sql)
 
 1. 启动 [hippo4j-server](https://github.com/acmenlt/dynamic-threadpool/tree/develop/hippo4j-server) 模块下 ServerApplication 应用类
 
